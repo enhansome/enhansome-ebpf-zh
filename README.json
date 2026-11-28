@@ -21,7 +21,7 @@
                 "open_issues": 1096,
                 "owner": "iovisor",
                 "repo": "bcc",
-                "stars": 22770,
+                "stars": 22769,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:07:53.435Z"
@@ -76,7 +76,7 @@
                 "open_issues": 1096,
                 "owner": "iovisor",
                 "repo": "bcc",
-                "stars": 22770,
+                "stars": 22769,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:07:53.435Z"
@@ -245,7 +245,7 @@
             "open_issues": 1096,
             "owner": "iovisor",
             "repo": "bcc",
-            "stars": 22770,
+            "stars": 22769,
             "topics": []
           },
           "first_seen": "2026-08-29T01:07:53.435Z"
@@ -266,7 +266,7 @@
             "open_issues": 1096,
             "owner": "iovisor",
             "repo": "bcc",
-            "stars": 22770,
+            "stars": 22769,
             "topics": []
           },
           "first_seen": "2026-08-29T01:07:53.435Z"
@@ -340,7 +340,7 @@
             "open_issues": 1096,
             "owner": "iovisor",
             "repo": "bcc",
-            "stars": 22770,
+            "stars": 22769,
             "topics": []
           },
           "first_seen": "2026-08-29T01:07:53.435Z"
@@ -361,7 +361,7 @@
             "open_issues": 1096,
             "owner": "iovisor",
             "repo": "bcc",
-            "stars": 22770,
+            "stars": 22769,
             "topics": []
           },
           "first_seen": "2026-08-29T01:07:53.435Z"
@@ -538,7 +538,7 @@
                 "open_issues": 1096,
                 "owner": "iovisor",
                 "repo": "bcc",
-                "stars": 22770,
+                "stars": 22769,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:07:53.435Z"
@@ -559,7 +559,7 @@
                 "open_issues": 1096,
                 "owner": "iovisor",
                 "repo": "bcc",
-                "stars": 22770,
+                "stars": 22769,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:07:53.435Z"
@@ -612,7 +612,7 @@
                 "open_issues": 17,
                 "owner": "libbpf",
                 "repo": "libbpf-bootstrap",
-                "stars": 1540,
+                "stars": 1541,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:07:53.435Z"
@@ -640,7 +640,7 @@
                 "open_issues": 26,
                 "owner": "cilium",
                 "repo": "ebpf",
-                "stars": 8050,
+                "stars": 8051,
                 "topics": [
                   "btf",
                   "ebpf",
@@ -684,8 +684,8 @@
                 "id": 366477581,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-10-14T17:21:57Z",
-                "open_issues": 36,
+                "last_commit": "2026-11-28T16:51:49Z",
+                "open_issues": 35,
                 "owner": "aquasecurity",
                 "repo": "libbpfgo",
                 "stars": 854,
@@ -718,11 +718,11 @@
                 "id": 331227477,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T14:24:03Z",
+                "last_commit": "2026-11-28T13:44:16Z",
                 "open_issues": 224,
                 "owner": "aya-rs",
                 "repo": "aya",
-                "stars": 4932,
+                "stars": 4935,
                 "topics": [
                   "bpf",
                   "ebpf",
@@ -811,7 +811,7 @@
                 "language": "Rust",
                 "license": "MIT",
                 "last_commit": "2026-11-27T19:23:43Z",
-                "open_issues": 24,
+                "open_issues": 23,
                 "owner": "eunomia-bpf",
                 "repo": "eunomia-bpf",
                 "stars": 912,
@@ -882,7 +882,7 @@
                 "id": 78370639,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T16:30:22Z",
+                "last_commit": "2026-11-28T02:28:11Z",
                 "open_issues": 15,
                 "owner": "qmonnet",
                 "repo": "rbpf",
@@ -912,11 +912,11 @@
                 "id": 42490910,
                 "language": "C",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T04:43:00Z",
-                "open_issues": 11,
+                "last_commit": "2026-11-28T15:03:05Z",
+                "open_issues": 13,
                 "owner": "iovisor",
                 "repo": "ubpf",
-                "stars": 998,
+                "stars": 999,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:07:53.435Z"
@@ -933,8 +933,8 @@
                 "id": 137548993,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-25T20:43:35Z",
-                "open_issues": 37,
+                "last_commit": "2026-11-28T16:52:22Z",
+                "open_issues": 38,
                 "owner": "vbpf",
                 "repo": "prevail",
                 "stars": 476,
@@ -1079,11 +1079,11 @@
                 "id": 48109239,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T23:24:37Z",
-                "open_issues": 1056,
+                "last_commit": "2026-11-28T18:15:25Z",
+                "open_issues": 1059,
                 "owner": "cilium",
                 "repo": "cilium",
-                "stars": 25925,
+                "stars": 25931,
                 "topics": [
                   "bpf",
                   "cncf",
@@ -1156,7 +1156,7 @@
                     "open_issues": 1096,
                     "owner": "iovisor",
                     "repo": "bcc",
-                    "stars": 22770,
+                    "stars": 22769,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:07:53.435Z"
@@ -1174,7 +1174,7 @@
                     "language": "C++",
                     "license": null,
                     "last_commit": "2026-11-26T23:41:15Z",
-                    "open_issues": 479,
+                    "open_issues": 484,
                     "owner": "p4lang",
                     "repo": "p4c",
                     "stars": 852,
@@ -1240,7 +1240,7 @@
                 "open_issues": 402,
                 "owner": "pixie-io",
                 "repo": "pixie",
-                "stars": 6567,
+                "stars": 6566,
                 "topics": [
                   "aks",
                   "apache-arrow",
@@ -1464,7 +1464,7 @@
                 "open_issues": 331,
                 "owner": "cilium",
                 "repo": "tetragon",
-                "stars": 5241,
+                "stars": 5243,
                 "topics": [
                   "bpf",
                   "ebpf",
@@ -1491,7 +1491,7 @@
                 "open_issues": 133,
                 "owner": "aquasecurity",
                 "repo": "tracee",
-                "stars": 4689,
+                "stars": 4690,
                 "topics": [
                   "bpf",
                   "docker",
@@ -1605,7 +1605,7 @@
                 "open_issues": 441,
                 "owner": "inspektor-gadget",
                 "repo": "inspektor-gadget",
-                "stars": 2980,
+                "stars": 2981,
                 "topics": [
                   "bpf",
                   "bpf-programs",
@@ -1979,7 +1979,7 @@
                 "open_issues": 1096,
                 "owner": "iovisor",
                 "repo": "bcc",
-                "stars": 22770,
+                "stars": 22769,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:07:53.435Z"
@@ -2015,7 +2015,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:39:43.025Z",
+    "last_updated": "2026-11-28T22:55:16.801Z",
     "original_repository_info": {
       "archived": false,
       "description": "与 eBPF 相关的精选项目的中文清单 （自动翻译自 https://github.com/zoidyzoidzoid/awesome-ebpf）",
